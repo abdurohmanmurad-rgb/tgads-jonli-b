@@ -12,40 +12,60 @@
 <meta property="og:image" content="og.jpg">
 <meta property="og:type" content="website">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<!-- ===================== TEZ YUKLASH: kechiktirilgan piksellar =============
+     Muammo: fbevents.js (~400 KB) va gtag/js (~350 KB) sahifa bilan birga
+     yuklanardi — sahifa ochilishi 2-3 barobar sekinlashardi.
 
+     Yechim: navbat (queue) DARHOL tayyor bo'ladi, og'ir fayllar esa
+       (a) foydalanuvchi biror harakat qilganda, yoki
+       (b) sahifa to'liq yuklangach + 1200 ms
+     qaysi biri oldin kelsa — o'shanda yuklanadi.
 
-<!-- ============================ Telegram Ads Pixel ==========================
-     Asosiy kod — kampaniyadagi HAMMA sahifada bo'lishi shart.
-     Event kodi faqat rahmat.html da (konversiya sahifasi) turadi.
-     ======================================================================== -->
-<script>(function(t,l,g,r,m){t[g]||(g=t[g]=function(){g.run?g.run.apply(g,arguments):g.queue.push(arguments)},g.queue=[],t=l.createElement(r),t.async=!0,t.src=m,l=l.getElementsByTagName(r)[0],l.parentNode.insertBefore(t,l))})(window,document,'tgp','script','https://telegram.org/js/pixel.js');tgp('init','npsxWmNw');</script>
-<!-- ========================== /Telegram Ads Pixel ========================= -->
-
-<link rel="preconnect" href="https://connect.facebook.net" crossorigin>
+     Hodisa YO'QOLMAYDI: fbq/gtag/tgp chaqiruvlari navbatga tushadi va
+     skript yetib kelgach avtomatik yuboriladi.
+     ======================================================================= -->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2328532971289697');
-fbq('track', 'PageView');
+(function (w, d) {
+  /* Meta Pixel navbati */
+  if (!w.fbq) { var n = w.fbq = function () {
+    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+    if (!w._fbq) w._fbq = n; n.push = n; n.loaded = true; n.version = '2.0'; n.queue = []; }
+  fbq('init', '2328532971289697'); fbq('track', 'PageView');
+
+  /* Google Analytics navbati */
+  w.dataLayer = w.dataLayer || [];
+  w.gtag = function () { dataLayer.push(arguments) };
+  gtag('js', new Date()); gtag('config', 'G-G19G9PL4TK');
+
+  /* Telegram Ads navbati */
+  if (!w.tgp) { var t = w.tgp = function () {
+    t.run ? t.run.apply(t, arguments) : t.queue.push(arguments) }; t.queue = []; }
+  tgp('init', 'npsxWmNw');
+
+  var yuklandi = false;
+  function yukla() {
+    if (yuklandi) return; yuklandi = true;
+    [ 'https://connect.facebook.net/en_US/fbevents.js',
+    'https://www.googletagmanager.com/gtag/js?id=G-G19G9PL4TK',
+    'https://telegram.org/js/pixel.js',
+    ].forEach(function (src) {
+      var s = d.createElement('script'); s.async = true; s.src = src;
+      d.head.appendChild(s);
+    });
+  }
+  ['pointerdown','touchstart','keydown','scroll','mousemove'].forEach(function (e) {
+    w.addEventListener(e, yukla, { once: true, passive: true });
+  });
+  if (d.readyState === 'complete') setTimeout(yukla, 1200);
+  else w.addEventListener('load', function () { setTimeout(yukla, 1200) });
+  /* Odam tezda chiqib ketsa ham PageView yo'qolmasin */
+  w.addEventListener('pagehide', yukla);
+})(window, document);
 </script>
+<!-- =================== /TEZ YUKLASH =================== -->
+
 <noscript><img height="1" width="1" style="display:none" alt=""
 src="https://www.facebook.com/tr?id=2328532971289697&ev=PageView&noscript=1"></noscript>
-
-<link rel="preconnect" href="https://www.googletagmanager.com">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-G19G9PL4TK"></script>
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-gtag('js',new Date());gtag('config','G-G19G9PL4TK');
-</script>
 
 <style>
 :root{
