@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joyingiz band qilindi — 2-sentabr, 20:00</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B13">
+<link rel="icon" href="logo.webp">
+
+
+<!-- ============================ Telegram Ads Pixel ==========================
+     Asosiy kod — kampaniyadagi HAMMA sahifada bo'lishi shart.
+     Event kodi faqat rahmat.html da (konversiya sahifasi) turadi.
+     ======================================================================== -->
+<script>(function(t,l,g,r,m){t[g]||(g=t[g]=function(){g.run?g.run.apply(g,arguments):g.queue.push(arguments)},g.queue=[],t=l.createElement(r),t.async=!0,t.src=m,l=l.getElementsByTagName(r)[0],l.parentNode.insertBefore(t,l))})(window,document,'tgp','script','https://telegram.org/js/pixel.js');tgp('init','npsxWmNw');</script>
+<!-- ========================== /Telegram Ads Pixel ========================= -->
+
+<link rel="preconnect" href="https://connect.facebook.net" crossorigin>
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2328532971289697');
+fbq('track', 'PageView');
+</script>
+<script>
+/* ---------------------------------------------------------------------------
+   Telegram Ads — konversiya hodisasi (ad event code).
+   Faqat FORMANI TO'LDIRGANLAR uchun ishlaydi va telefon bo'yicha bir marta.
+   Nega dedup kerak: rahmat sahifasini yangilagan yoki keyin qayta ochgan
+   odam ikkinchi konversiya bo'lib sanalmasin — aks holda Telegram Ads
+   noto'g'ri raqamlarga qarab optimallashtiradi.
+   --------------------------------------------------------------------------- */
+(function () {
+  var lead = {};
+  try { lead = JSON.parse(localStorage.getItem('tgs_lead') || '{}'); } catch (e) {}
+  var raqam = String(lead.phone || '').replace(/\D/g, '');
+  if (!raqam) return;                       // formani to'ldirmagan — hodisa yo'q
+
+  var kalit = 'tgp_event_' + raqam;
+  try { if (localStorage.getItem(kalit)) return; } catch (e) {}
+
+  try {
+    tgp('event', 'npsxWmNw-4KdRpq04');
+    localStorage.setItem(kalit, '1');
+  } catch (e) {}
+})();
+</script>
+<script>
+/* Lead — telefon boʻyicha dedup. Faqat formani toʻldirganlar uchun. */
+(function () {
+  var lead = {};
+  try { lead = JSON.parse(localStorage.getItem('tgs_lead') || '{}'); } catch (e) {}
+  var digits = String(lead.phone || '').replace(/\D/g, '');
+  if (!digits) return;
+  var key = 'tgs_fbq_lead_' + digits;
+  try { if (localStorage.getItem(key)) return; } catch (e) {}
+  fbq('track', 'Lead', {}, { eventID: 'lead_' + digits });
+  try { localStorage.setItem(key, '1'); } catch (e) {}
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=2328532971289697&ev=PageView&noscript=1"></noscript>
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G19G9PL4TK"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-G19G9PL4TK');
+</script>
+
+<style>
+@font-face{font-family:Mont;src:url(montserrat.woff2) format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:InterX;src:url(inter.woff2) format('woff2');font-weight:400 800;font-display:swap}
+:root{
+  --tun:#070B13; --taxta:#101828; --chiziq:#1E293B;
+  --oq:#F1F5F9; --kul:#94A3B8; --kulsust:#64748B;
+  --tg:#3E9BFF; --tilla:#E8B04B; --yashil:#22C55E;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--tun);color:var(--oq);
+  font-family:InterX,-apple-system,'Segoe UI',system-ui,sans-serif;
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+
+.brendbar{border-bottom:1px solid var(--chiziq);background:#04070D;padding:11px 16px;text-align:center}
+.brend{margin:0;font-family:Mont,sans-serif;font-weight:800;font-size:13px;
+  letter-spacing:.16em;color:var(--oq)}
+.brend span{border:1.5px solid var(--tg);color:var(--tg);padding:1px 7px;margin-left:4px;border-radius:4px}
+
+.oram{max-width:560px;margin:0 auto;padding:26px 20px 44px;text-align:center}
+
+.belgi{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(34,197,94,.4);
+  background:rgba(34,197,94,.1);border-radius:999px;padding:7px 16px;
+  font-size:13.5px;font-weight:700;color:var(--yashil);margin:0 0 18px}
+.belgi svg{width:15px;height:15px;fill:var(--yashil)}
+
+h1{font-family:Mont,sans-serif;font-weight:800;font-size:clamp(24px,6.2vw,32px);
+  line-height:1.26;margin:0 0 12px;text-wrap:balance}
+h1 .urgu{color:var(--tilla)}
+.lead{margin:0 0 22px;font-size:16px;color:var(--kul);line-height:1.6}
+
+.watch{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+  background:var(--tilla);color:#1A1206;text-decoration:none;
+  font-family:Mont,sans-serif;font-weight:800;font-size:clamp(15px,4.2vw,18px);
+  padding:20px 16px;border-radius:999px;
+  box-shadow:0 12px 34px -12px rgba(232,176,75,.75);transition:background .16s}
+.watch:hover{background:#F2BE5F}
+.watch svg{width:19px;height:19px;fill:currentColor;flex:0 0 auto}
+.izoh{margin:12px 0 0;font-size:12.5px;color:var(--kulsust)}
+
+.qutis{margin:30px 0 0;border:1px solid var(--chiziq);background:var(--taxta);
+  border-radius:14px;padding:18px 18px 16px;text-align:left}
+.qutis h2{font-family:Mont,sans-serif;font-weight:800;font-size:17px;margin:0 0 10px;text-align:center;color:var(--oq)}
+.ro{margin:0;padding:0;list-style:none}
+.ro li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;
+  color:var(--kul);line-height:1.5;padding:6px 0}
+.ro li::before{content:"";flex:0 0 7px;width:7px;height:7px;border-radius:50%;
+  background:var(--tg);margin-top:7px}
+
+/* keyingi qadam — voronkaning davomi */
+.keyin{margin:26px 0 0;border:1px solid #3A2E14;background:#161206;border-radius:14px;
+  padding:20px 18px;text-align:center}
+.keyin .sav{font-family:Mont,sans-serif;font-weight:800;font-size:clamp(17px,4.6vw,21px);
+  margin:0 0 8px;line-height:1.32;color:var(--oq)}
+.keyin p{margin:0 0 14px;font-size:14.5px;color:#C9B98F;line-height:1.55}
+.keyin a{display:block;border:1.5px solid var(--tilla);color:var(--tilla);
+  text-decoration:none;font-family:Mont,sans-serif;font-weight:800;font-size:15.5px;
+  padding:15px;border-radius:999px;transition:background .16s,color .16s}
+.keyin a:hover{background:var(--tilla);color:#1A1206}
+.keyin .mayda{margin:10px 0 0;font-size:12px;color:var(--kulsust)}
+</style>
+</head>
+
+<body>
+
+<header class="brendbar">
+  <p class="brend">TELEGRAM <span>SIRLARI</span></p>
+</header>
+
+<main class="oram">
+
+  <p class="belgi">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+    Joyingiz band qilindi
+  </p>
+
+  <h1 id="who">Sizni <span class="urgu">2-sentabr, 20:00</span> da kutamiz</h1>
+  <p class="lead">Efir <b>Telegram kanalda</b> boʻlib oʻtadi. Kanalga qoʻshiling &mdash;
+     boshlanishidan oldin eslatma yuboramiz va sovgʻangizni ham shu yerga tashlaymiz.</p>
+
+  <a class="watch" id="watch" data-olcha="Darslikni-korish" href="#" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 16.6 9.6 20c.4 0 .6-.2.8-.4l1.9-1.8 3.9 2.9c.7.4 1.2.2 1.4-.7l2.6-12.2c.2-1-.4-1.4-1-1.1L3.4 12.4c-1 .4-1 1-.2 1.2l4.4 1.4L18 8.3c.5-.3.9-.1.6.2l-8.8 8.1Z"/></svg>
+    TELEGRAM KANALGA QOʻSHILISH
+  </a>
+  <p class="izoh">Eslatma yuboriladi &middot; Butunlay bepul &middot; Toʻlov soʻralmaydi</p>
+
+  <div class="qutis">
+    <h2>Jonli darsda nimalar boʻladi</h2>
+    <ul class="ro">
+      <li>Telegram Ads’da birinchi $1000+ ni 15 kunda topish modeli</li>
+      <li>Boshlash uchun qancha vaqt va byudjet kerakligi</li>
+      <li>Birinchi mijozgacha boʻlgan qadamlar ketma-ketligi</li>
+      <li>Koʻpchilik qiladigan 3 ta xato va ularni qanday aylanib oʻtish</li>
+      <li>Efir oxirida savollarga jonli javob beraman</li>
+    </ul>
+  </div>
+
+  <div class="qutis" style="border-color:#3A2E14;background:#161206">
+    <h2 style="color:#E8B04B">Sovgʻangiz</h2>
+    <p style="margin:0;text-align:center;font-size:14.5px;color:#C9B98F;line-height:1.55">
+      &laquo;Ikkinchi Miya&raquo; darsligi &mdash; kanalga qoʻshilganingizdan soʻng
+      yuboriladi. Efirdan oldin koʻrib chiqing.
+    </p>
+  </div>
+
+  <!-- KEYINGI QADAM: efirdan keyin voronka davom etadi -->
+  <div class="keyin">
+    <p class="sav">Efirni kutmasdan boshlashni xohlaysizmi?</p>
+    <p>Mentorshipda birinchi mijozgacha boʻlgan yoʻlni birga bosib oʻtamiz &mdash;
+      va kamida bitta mijoz olishingizni kafolatlayman.</p>
+    <a href="mentorship" id="keyingi" data-olcha="Mentorshipga-otish">Mentorship haqida oʻqish</a>
+    <p class="mayda">Hozircha hech narsa toʻlanmaydi &middot; Joyni band qilish bepul</p>
+  </div>
+
+</main>
+
+<script src="config.js"></script>
+<script src="olcha.js?v=1" defer></script>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
