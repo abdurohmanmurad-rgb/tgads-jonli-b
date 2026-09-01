@@ -295,6 +295,8 @@
       }
     }
 
+    if (qadam2 && !qadam1) qadamKorsat(2);
+
     if (qadam1) {
       [].slice.call(qadam1.querySelectorAll(".javob")).forEach(function (tugma) {
         tugma.addEventListener("click", function () {
